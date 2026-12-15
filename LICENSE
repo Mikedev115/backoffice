@@ -1,0 +1,159 @@
+Backoffice End User Licence Agreement
+Version 1.0 · Effective 2026-12-16 · Applies to Backoffice v0.1.0 and later
+
+Copyright (c) 2026 Chayapol Promsavana (Mike). All rights reserved.
+
+Backoffice is not open-source software. No source code is published. This
+repository holds the public description and this Licence only; the Software
+ships as binaries. No source is published for anyone to modify, build,
+repackage, rebrand, or redistribute.
+
+===============================================================================
+สรุปเป็นภาษาไทย
+(สรุปเพื่อความเข้าใจเท่านั้น ไม่ใช่ตัวสัญญา ตัวสัญญาคือภาษาอังกฤษด้านล่าง)
+
+  ใช้ได้        ติดตั้งและใช้ฟรี กี่เครื่องก็ได้ ใช้ทำงานหาเงินได้
+  ข้อมูลของคุณ  ข้อมูลที่คุณกรอก เอกสารที่โปรแกรมออก และไฟล์ของคุณ เป็นของคุณ
+  ห้าม          แก้ไขตัวโปรแกรม ทำเวอร์ชันของตัวเอง คัดลอก แจกจ่ายต่อ ขายต่อ
+                เปลี่ยนชื่อหรือรีแบรนด์ และอ้างว่าเป็นผู้เขียน
+  ไม่มีซอร์ส     ซอร์สโค้ดไม่เปิดเผย
+  ถ้าแก้        สัญญานี้สิ้นสุดทันที และไม่มีการสนับสนุนใด ๆ จากผู้เขียน
+  ไม่รับประกัน  โปรแกรมนี้ทำงานบนเครื่องคุณ ความเสี่ยงเป็นของคุณ
+===============================================================================
+
+1. DEFINITIONS
+
+   "Software" means the Backoffice application, in binary form, including its
+   documentation and any update the Licensor makes available.
+
+   "Licensor" means Chayapol Promsavana (Mike), the sole author and sole
+   copyright holder of the Software.
+
+   "You" means the individual or legal entity exercising the permissions
+   granted by this Licence.
+
+   "Your Content" means anything You enter into or produce with the Software:
+   accounts, contacts, projects, entries, documents, reports, configuration
+   files, and the files the Software produces on Your instruction.
+
+2. LICENCE GRANTED
+
+   Subject to Your compliance with this Licence, the Licensor grants You a
+   free of charge, worldwide, non-exclusive, non-transferable, revocable
+   licence to install and run the Software on any number of devices You own
+   or control, for any purpose, including commercial work and work performed
+   for clients.
+
+   This is a licence to use the Software. No ownership of the Software passes
+   to You, and no right is granted that is not stated here.
+
+3. NO SOURCE CODE
+
+   The Software is provided in binary form only. No source code is published,
+   and nothing in this Licence grants You any right to obtain, use, copy, or
+   reuse the source code. You may not reverse engineer, decompile, or
+   disassemble the Software, except to the extent applicable law expressly
+   permits it despite this restriction.
+
+4. YOUR DATA IS YOURS
+
+   Nothing in this Licence restricts Your Content. Your Content is Yours.
+   The Licensor claims no ownership in it and no licence to it.
+
+5. RESTRICTIONS
+
+   Except as expressly permitted in Section 2 and Section 4, You may not:
+
+   a) modify, adapt, translate, port, or create derivative works of the
+      Software;
+   b) distribute, publish, sublicense, sell, rent, lease, lend, or host the
+      Software, or make it available to any third party, whether or not for
+      a fee, and whether in source or binary form;
+   c) copy the Software for any purpose other than installing and running it
+      under Section 2;
+   d) rebrand the Software, or distribute it under any name, mark, or
+      identity other than those the Licensor uses for it;
+   e) remove, alter, or obscure any copyright, licence, attribution, or
+      notice in or displayed by the Software;
+   f) represent that You authored the Software, or claim it or any part of it
+      as Your own work or Your own intellectual property;
+   g) use the Software to build a substantially similar competing product by
+      copying its design or behaviour;
+   h) circumvent or disable any release-signature verification the Software
+      performs, or sign a build as though it came from the Licensor.
+
+   Nothing in this Section limits any right You hold under applicable law that
+   cannot be waived by contract.
+
+6. THIRD-PARTY COMPONENTS
+
+   The Software includes third-party components licensed by their own authors
+   under their own terms. This Licence does not change, restrict, or supersede
+   Your rights in any third-party component.
+
+7. TRADEMARKS
+
+   "หลังบ้าน", "backoffice", the Backoffice wordmark, and the Backoffice logo
+   are trademarks of the Licensor. This Licence grants no right to use them.
+   You may use the name "Backoffice" only to refer accurately to the Software.
+
+8. FEEDBACK AND CONTRIBUTIONS
+
+   The Licensor welcomes bug reports and ideas, and is under no obligation to
+   act on them. If You send the Licensor a suggestion, a bug report, a design,
+   or a patch, You grant the Licensor an irrevocable, worldwide, royalty-free
+   right to use it in the Software without restriction, attribution, or
+   payment. Do not send anything You are not free to give on those terms.
+
+9. SUPPORT
+
+   The Licensor provides support at his sole discretion and owes You none.
+   Support is not available for a modified copy of the Software.
+
+10. YOUR MACHINE AND YOUR DATA
+
+   The Software runs on Your device and stores its data on Your device. You
+   are responsible for the accounts, devices, backups, and services You
+   configure and use with it, and for deciding what the Software is permitted
+   to do on Your device.
+
+11. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE LICENSOR
+   DOES NOT WARRANT THAT THE SOFTWARE WILL BE UNINTERRUPTED, ERROR-FREE, OR
+   THAT IT WILL NOT DAMAGE, DELETE, OR DISCLOSE YOUR DATA.
+
+12. LIMITATION OF LIABILITY
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+   LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN
+   CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH
+   THE SOFTWARE OR ITS USE, INCLUDING ANY LOSS OF DATA, LOSS OF PROFITS, OR
+   BUSINESS INTERRUPTION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+   Nothing here excludes liability that cannot lawfully be excluded.
+
+13. TERM AND TERMINATION
+
+   This Licence takes effect when You first install, run, or copy the
+   Software, and continues until terminated.
+
+   It terminates automatically and immediately if You breach any term of it.
+   On termination You must stop using the Software and delete every copy You
+   hold. Sections 6, 7, 8, 11, 12, and 15 survive termination.
+
+14. CHANGES TO THIS LICENCE
+
+   The Licensor may issue a different licence for a future version. A version
+   You already hold keeps the licence it was released under.
+
+15. GOVERNING LAW
+
+   This Licence is governed by the laws of the Kingdom of Thailand, without
+   regard to its conflict-of-law rules. If any provision is held
+   unenforceable, the remainder stays in force.
+
+Contact: phrmsawanachyphl@gmail.com
+Project: https://github.com/Mikedev115/backoffice
