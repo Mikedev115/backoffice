@@ -1,0 +1,4 @@
+# dependencies / build output
+site/node_modules/
+site/.svelte-kit/
+site/build/

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-labelledby="favicon-title">
+  <title id="favicon-title">หลังบ้าน</title>
+  <rect width="32" height="32" rx="8" fill="#0f2748"/>
+  <path d="M4 10.5Q9.5 7.5 15 10.5V25Q9.5 22 4 25Z" fill="#ffffff"/>
+  <path d="M17 10.5Q22.5 7.5 28 10.5V25Q22.5 22 17 25Z" fill="#ffffff"/>
+  <rect x="6.6" y="16.5" width="6" height="3.6" rx="1.8" fill="#2563eb"/>
+  <path d="M19.1 18.2L21.7 20.8L25.7 15.8" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

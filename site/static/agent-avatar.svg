@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="agent-title">
+  <title id="agent-title">ผู้ช่วยหลังบ้าน</title>
+  <rect width="64" height="64" rx="16" fill="#2563eb"/>
+  <path d="M20 43V52.5Q20 54.8 22.4 53.4L31.5 44.5Z" fill="#ffffff"/>
+  <rect x="11" y="13" width="42" height="32" rx="11" fill="#ffffff"/>
+  <circle cx="24.5" cy="26.5" r="3.4" fill="#0f2748"/>
+  <circle cx="39.5" cy="26.5" r="3.4" fill="#0f2748"/>
+  <path d="M24.5 34Q32 40 39.5 34" fill="none" stroke="#0f2748" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

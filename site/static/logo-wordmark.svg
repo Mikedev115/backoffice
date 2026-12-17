@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 56" width="200" height="56" role="img" aria-labelledby="wordmark-title">
+  <title id="wordmark-title">หลังบ้าน</title>
+  <g transform="translate(10 4) scale(0.75)">
+    <rect width="64" height="64" rx="15" fill="#0f2748"/>
+    <path d="M9 21Q19.5 15 30 21V50Q19.5 44 9 50Z" fill="#ffffff"/>
+    <path d="M34 21Q44.5 15 55 21V50Q44.5 44 34 50Z" fill="#ffffff"/>
+    <rect x="13" y="26" width="13" height="3" rx="1.5" fill="#2563eb"/>
+    <rect x="13" y="32.5" width="10" height="3" rx="1.5" fill="#2563eb"/>
+    <rect x="13" y="39" width="11.5" height="3" rx="1.5" fill="#2563eb"/>
+    <path d="M39.1 34.2L42.8 37.9L49.8 29.9" fill="none" stroke="#2563eb" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="70" y="42.5" font-family="'LINE Seed Sans TH', 'Sarabun', 'Noto Sans Thai', sans-serif" font-size="34" font-weight="700" fill="#0f2748">หลังบ้าน</text>
+</svg>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mikedev115.github.io/backoffice/sitemap.xml
