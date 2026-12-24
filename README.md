@@ -8,7 +8,7 @@
 
 **เว็บไซต์:** <https://mikedev115.github.io/backoffice/> — ฟีเจอร์ วิธีติดตั้ง คู่มือ CLI และคำถามที่พบบ่อย พร้อมลิงก์ดาวน์โหลดจาก [Releases](https://github.com/Mikedev115/backoffice/releases)
 
-- **รุ่นปัจจุบัน:** 0.1.0 — ดาวน์โหลดที่ [Releases](https://github.com/Mikedev115/backoffice/releases)
+- **รุ่นปัจจุบัน:** 0.2.0 — ดาวน์โหลดที่ [Releases](https://github.com/Mikedev115/backoffice/releases)
 - **ซอร์สโค้ด:** ไม่เปิดเผย — รีโปนี้เก็บเฉพาะเอกสารและสัญญาอนุญาต
 - **สัญญาอนุญาต:** ใช้ฟรี ห้ามคัดลอก/แก้ไข/แจกจ่าย → [LICENSE](LICENSE)
 
@@ -29,9 +29,9 @@
 
 ดาวน์โหลดจาก [Releases](https://github.com/Mikedev115/backoffice/releases)
 
-- **Windows** — `BackofficeSetup-0.1.0.exe` ติดตั้งเฉพาะผู้ใช้ (ไม่ต้องสิทธิ์ admin; ทางลัด Start Menu/เดสก์ท็อป,
-  ถอนใน Settings → Apps) หรือ `backoffice-0.1.0-windows-amd64.zip` แบบ portable (`bo.exe serve --open`)
-- **Linux** — `backoffice-0.1.0-linux-amd64.tar.gz` แล้ว `sh install.sh` (ลง `~/.local/bin/bo` + เมนู «หลังบ้าน»)
+- **Windows** — `BackofficeSetup-0.2.0.exe` ติดตั้งเฉพาะผู้ใช้ (ไม่ต้องสิทธิ์ admin; ทางลัด Start Menu/เดสก์ท็อป,
+  ถอนใน Settings → Apps) หรือ `backoffice-0.2.0-windows-amd64.zip` แบบ portable (`bo.exe serve --open`)
+- **Linux** — `backoffice-0.2.0-linux-amd64.tar.gz` แล้ว `sh install.sh` (ลง `~/.local/bin/bo` + เมนู «หลังบ้าน»)
 - **อัปเดต** — เปิดหน้า «เกี่ยวกับโปรแกรม» ในโปรแกรม (`#/admin/about`) แล้วกด «ตรวจอัปเดต» —
   ดาวน์โหลด ตรวจ SHA-256 และรีสตาร์ทเป็นรุ่นใหม่ให้เอง
 
